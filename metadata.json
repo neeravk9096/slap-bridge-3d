@@ -1,0 +1,6 @@
+{
+  "name": "Slap Bridge 3D",
+  "description": "Hilarious 3D bridge-duel arcade game with goofy ragdoll physics, timing slaps, bosses, upgrades, glove skins, and synthesized Web Audio sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
